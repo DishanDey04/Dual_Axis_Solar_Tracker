@@ -1,0 +1,24 @@
+controller_manager:
+  ros__parameters:
+
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    solar_tracker_controller:
+      type: position_controllers/JointGroupPositionController
+
+solar_tracker_controller:
+  ros__parameters:
+
+    joints:
+      - azimuth_joint
+      - elevation_joint
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity

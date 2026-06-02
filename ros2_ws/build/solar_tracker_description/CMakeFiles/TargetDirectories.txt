@@ -1,0 +1,9 @@
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/uninstall.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/solar_tracker_description_uninstall.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/test.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/edit_cache.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/rebuild_cache.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/list_install_components.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/install.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/install/local.dir
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/CMakeFiles/install/strip.dir

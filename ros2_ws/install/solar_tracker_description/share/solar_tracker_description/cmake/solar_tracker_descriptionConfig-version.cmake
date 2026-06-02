@@ -1,0 +1,1 @@
+/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description/ament_cmake_core/solar_tracker_descriptionConfig-version.cmake

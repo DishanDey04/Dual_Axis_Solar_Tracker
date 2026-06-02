@@ -1,0 +1,59 @@
+[0.009s] Invoking command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/src/solar_tracker_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description
+[0.011s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.011s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.011s]   CMake.
+[0.011s] 
+[0.011s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.011s]   to tell CMake that the project requires at least <min> but has been updated
+[0.012s]   to work with policies introduced by <max> or earlier.
+[0.012s] 
+[0.012s] [0m
+[0.052s] -- The C compiler identification is GNU 13.3.0
+[0.095s] -- The CXX compiler identification is GNU 13.3.0
+[0.100s] -- Detecting C compiler ABI info
+[0.140s] -- Detecting C compiler ABI info - done
+[0.151s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.151s] -- Detecting C compile features
+[0.151s] -- Detecting C compile features - done
+[0.161s] -- Detecting CXX compiler ABI info
+[0.209s] -- Detecting CXX compiler ABI info - done
+[0.221s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.221s] -- Detecting CXX compile features
+[0.222s] -- Detecting CXX compile features - done
+[0.229s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.368s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[0.413s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.489s] -- Configuring done (0.5s)
+[0.491s] -- Generating done (0.0s)
+[0.491s] -- Build files have been written to: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description
+[0.494s] Invoked command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/src/solar_tracker_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description
+[0.495s] Invoking command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake --build /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description -- -j16 -l16
+[0.506s] Invoked command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake --build /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description -- -j16 -l16
+[0.508s] Invoking command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake --install /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description
+[0.510s] -- Install configuration: ""
+[0.510s] -- Execute custom install script
+[0.510s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/meshes/azimuth_link.stl
+[0.512s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/meshes/azimuth_motor_gear.stl
+[0.513s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/meshes/base_link.stl
+[0.515s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/meshes/elevation_motor_gear.stl
+[0.517s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/meshes/panel_link.stl
+[0.519s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/urdf/solar_tracker.urdf.xacro
+[0.520s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/launch/display.launch.py
+[0.522s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/launch/gazebo.launch.py
+[0.524s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/config/controllers.yaml
+[0.525s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/ament_index/resource_index/package_run_dependencies/solar_tracker_description
+[0.527s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/ament_index/resource_index/parent_prefix_path/solar_tracker_description
+[0.529s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/environment/ament_prefix_path.sh
+[0.530s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/environment/ament_prefix_path.dsv
+[0.532s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/environment/path.sh
+[0.533s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/environment/path.dsv
+[0.535s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/local_setup.bash
+[0.537s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/local_setup.sh
+[0.538s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/local_setup.zsh
+[0.540s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/local_setup.dsv
+[0.541s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/package.dsv
+[0.543s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/ament_index/resource_index/packages/solar_tracker_description
+[0.545s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/cmake/solar_tracker_descriptionConfig.cmake
+[0.546s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/cmake/solar_tracker_descriptionConfig-version.cmake
+[0.548s] -- Symlinking: /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/install/solar_tracker_description/share/solar_tracker_description/package.xml
+[0.551s] Invoked command in '/home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/local/bin/cmake --install /home/dishan/Projects/IoT/Dual_Axis_Solar_Tracker/ros2_ws/build/solar_tracker_description
